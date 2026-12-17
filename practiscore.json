@@ -19,6 +19,12 @@
   "events": [
     {
       "name": "Mason Lane Single day \"Gun Skills 101\"",
+      "date": "2027-04-19",
+      "url": "https://practiscore.com/events/mason-lane-single-day-gun-skills-101/participants/create",
+      "status": "open"
+    },
+    {
+      "name": "Mason Lane Single day \"Gun Skills 101\"",
       "date": "2027-04-20",
       "url": "https://practiscore.com/events/mason-lane-single-day-gun-skills-102/participants/create",
       "status": "open"
@@ -30,15 +36,9 @@
       "status": "open"
     },
     {
-      "name": "Mason Lane two day \"Movement skills\"",
+      "name": "Mason Lane Single day \"Gun Skills 102\"",
       "date": "2027-04-22",
-      "url": "https://practiscore.com/events/mason-lane-two-day-movement-skills/participants/create",
-      "status": "open"
-    },
-    {
-      "name": "Mason Lane two day \"Gun Skills 102\"",
-      "date": "2027-04-24",
-      "url": "https://practiscore.com/events/mason-lane-two-day-gun-skills-102/participants/create",
+      "url": "https://practiscore.com/events/mason-lane-single-day-gun-skills-102-2/participants/create",
       "status": "open"
     }
   ]
